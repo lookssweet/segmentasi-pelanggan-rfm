@@ -1,5 +1,7 @@
 # Segmentasi Pelanggan Ritel — RFM + K-Means (Kelompok 3, SI-5203)
 
+Aplikasi: https://segmentasi-pelanggan-rfm-qomq274pirn35zl4nvdfep.streamlit.app/
+
 Aplikasi Streamlit yang menerima nilai **Recency, Frequency, Monetary** pelanggan baru, lalu
 menampilkan persona/segmen, jarak ke centroid, rekomendasi kampanye, dan posisi pelanggan
 terhadap median tiap segmen. Dataset: Online Retail (UCI). Sampel model: 3.000 pelanggan, K=4.
@@ -24,6 +26,7 @@ requirements.txt
 ```
 
 ## Menjalankan
+Disarankan Python 3.12 (scikit-learn 1.6.1 belum punya paket siap pakai untuk Python 3.14).
 ```
 pip install -r requirements.txt
 streamlit run app.py
