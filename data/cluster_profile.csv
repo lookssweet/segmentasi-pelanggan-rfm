@@ -1,0 +1,5 @@
+Cluster,Jumlah_Pelanggan,Median_Recency,Median_Frequency,Median_Monetary,Total_Monetary,Pct_Pelanggan,Pct_Omzet,Persona
+0,507,8.0,10.0,3740.07,4261584.41,16.9,66.5,Pelanggan Terbaik (Champions)
+1,578,17.0,2.0,471.1,318865.78,19.3,5.0,Pelanggan Baru / Belanja Kecil (Promising / Low-Spend)
+2,804,55.0,4.0,1350.2800000000002,1438259.043,26.8,22.4,Pelanggan Setia Mulai Menurun (At-Risk Loyal)
+3,1111,172.0,1.0,302.46,390430.651,37.0,6.1,Pelanggan Tidak Aktif (Hibernating / Lost)
